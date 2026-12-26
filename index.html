@@ -426,4 +426,9 @@ btns.forEach((b,i)=>b.onclick=()=>{if(i===3){location.hash="records";show()}else
 addEventListener("hashchange",show);show();
 })();
 </script>
+<script>
+/* input ke bahar chhoote hi keyboard band (RR ke button par baar baar naam wala keyboard khulta tha) */
+document.addEventListener("pointerdown",e=>{const a=document.activeElement;
+ if(a&&a.matches("input,textarea")&&!e.target.closest("input,textarea,label"))a.blur()},true);
+</script>
 </body></html>
